@@ -13,3 +13,7 @@ repository-code: "https://github.com/BenFrohman/Clay-CD-not-certified"
 license: Apache-2.0
 date-released: "2026-11-04"
 version: "2.1.0"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23653014
+    description: 'Zenodo concept DOI (all versions): A Diverging History Clock Is Not a Blow-up Proof: Lean-Checked Lemmas Showing Why a Section 10 Navier-Stokes Argument Does Not Establish Fefferman (C) or (D)'
